@@ -9,7 +9,6 @@ const writing = defineCollection({
   schema: z.object({
     title: z.string(),
     date: z.coerce.date(),
-    date_color: z.string(),
   }),
 });
 
